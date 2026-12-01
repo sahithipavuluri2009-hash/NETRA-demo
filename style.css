@@ -1,4 +1,4 @@
-{
+* {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
@@ -63,4 +63,35 @@ nav a:hover {
 
 .header-right {
     display: flex;
-    align-items:
+    align-items: center;
+    gap: 8px;
+    color: #39d6a0;
+    font-size: 11px;
+}
+
+.online-dot {
+    width: 9px;
+    height: 9px;
+    background: #39d6a0;
+    border-radius: 50%;
+}
+
+#clock {
+    color: white;
+    margin-left: 10px;
+    font-family: monospace;
+}
+
+button {
+    background: #287ee8;
+    color: white;
+    border: 0;
+    padding: 13px 24px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1765c3;
+}
